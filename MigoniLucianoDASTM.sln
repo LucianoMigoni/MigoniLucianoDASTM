@@ -1,15 +1,20 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LucianoGaloMigoni-AppCRUD", "..\LucianoGaloMigoni-AppCRUD\LucianoGaloMigoni-AppCRUD\LucianoGaloMigoni-AppCRUD.csproj", "{2BFAAAAC-7EE6-0FCD-D6C3-DAE5CB2C7225}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio01", "Ej-01\Ejercicio01\Ejercicio01.csproj", "{4C9F5AB1-3483-05F9-7449-093FFA169C5B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio01", "..\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio01\Ejercicio01.csproj", "{B86C5B5E-9AF2-5B86-9D1F-D7AC97CEFB4A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio02", "Ej-02\Ejercicio02\Ejercicio02.csproj", "{AE8F20F0-152B-F79F-2DC3-08C257D84BD0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio02", "..\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\Ejercicio02.csproj", "{D852D153-85F7-9073-33F8-21B1D2745085}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppCRUD-Ado.Net", "TP-01\LucianoGaloMigoni-AppCRUD\LucianoGaloMigoni-AppCRUD\AppCRUD-Ado.Net.csproj", "{E38A9E76-A893-C9FA-D238-317F9C3F8D7E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LucianoGaloMigoni-AppCRUD-Dataset", "LucianoGaloMigoni-AppCRUD-Dataset\LucianoGaloMigoni-AppCRUD-Dataset.csproj", "{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppCRUD-Dataset", "TP-02\LucianoGaloMigoni-AppCRUD-Dataset\AppCRUD-Dataset.csproj", "{D62AB836-EE6F-0F80-84B9-646BD40BF1EA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,22 +22,22 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{2BFAAAAC-7EE6-0FCD-D6C3-DAE5CB2C7225}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{2BFAAAAC-7EE6-0FCD-D6C3-DAE5CB2C7225}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{2BFAAAAC-7EE6-0FCD-D6C3-DAE5CB2C7225}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{2BFAAAAC-7EE6-0FCD-D6C3-DAE5CB2C7225}.Release|Any CPU.Build.0 = Release|Any CPU
-		{B86C5B5E-9AF2-5B86-9D1F-D7AC97CEFB4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{B86C5B5E-9AF2-5B86-9D1F-D7AC97CEFB4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{B86C5B5E-9AF2-5B86-9D1F-D7AC97CEFB4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{B86C5B5E-9AF2-5B86-9D1F-D7AC97CEFB4A}.Release|Any CPU.Build.0 = Release|Any CPU
-		{D852D153-85F7-9073-33F8-21B1D2745085}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D852D153-85F7-9073-33F8-21B1D2745085}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D852D153-85F7-9073-33F8-21B1D2745085}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D852D153-85F7-9073-33F8-21B1D2745085}.Release|Any CPU.Build.0 = Release|Any CPU
-		{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C9F5AB1-3483-05F9-7449-093FFA169C5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C9F5AB1-3483-05F9-7449-093FFA169C5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C9F5AB1-3483-05F9-7449-093FFA169C5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C9F5AB1-3483-05F9-7449-093FFA169C5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE8F20F0-152B-F79F-2DC3-08C257D84BD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE8F20F0-152B-F79F-2DC3-08C257D84BD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE8F20F0-152B-F79F-2DC3-08C257D84BD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE8F20F0-152B-F79F-2DC3-08C257D84BD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E38A9E76-A893-C9FA-D238-317F9C3F8D7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E38A9E76-A893-C9FA-D238-317F9C3F8D7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E38A9E76-A893-C9FA-D238-317F9C3F8D7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E38A9E76-A893-C9FA-D238-317F9C3F8D7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D62AB836-EE6F-0F80-84B9-646BD40BF1EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D62AB836-EE6F-0F80-84B9-646BD40BF1EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D62AB836-EE6F-0F80-84B9-646BD40BF1EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D62AB836-EE6F-0F80-84B9-646BD40BF1EA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

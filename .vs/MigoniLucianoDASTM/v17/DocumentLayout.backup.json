@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}|LucianoGaloMigoni-AppCRUD-Dataset\\LucianoGaloMigoni-AppCRUD-Dataset.csproj|c:\\users\\lucia\\documents\\programacion\\poo\\migonilucianodastm\\lucianogalomigoni-appcrud-dataset\\dscrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
-      "RelativeMoniker": "D:0:0:{721468E7-B4F9-49BB-A2AC-DEB53FE94C45}|LucianoGaloMigoni-AppCRUD-Dataset\\LucianoGaloMigoni-AppCRUD-Dataset.csproj|solutionrelative:lucianogalomigoni-appcrud-dataset\\dscrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\dsCrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LucianoGaloMigoni-AppCRUD-Dataset\\dsCrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,19 +26,19 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs",
-              "RelativeToolTip": "LucianoGaloMigoni-AppCRUD-Dataset\\Form1.Designer.cs",
+              "DocumentIndex": 1,
+              "Title": "frmBaseDatosDataSet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs",
+              "RelativeDocumentMoniker": "LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs",
+              "ToolTip": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs",
+              "RelativeToolTip": "LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.Designer.cs",
               "ViewState": "AgIAANUAAAAAAAAAAAAuwO0AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-10T02:13:43.675Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "dsCrud.xsd",
               "DocumentMoniker": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\dsCrud.xsd",
               "RelativeDocumentMoniker": "LucianoGaloMigoni-AppCRUD-Dataset\\dsCrud.xsd",
@@ -50,11 +50,11 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs",
-              "RelativeDocumentMoniker": "LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs",
-              "ToolTip": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs",
-              "RelativeToolTip": "LucianoGaloMigoni-AppCRUD-Dataset\\Form1.cs",
+              "Title": "frmBaseDatosDataSet.cs",
+              "DocumentMoniker": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs",
+              "RelativeDocumentMoniker": "LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs",
+              "ToolTip": "C:\\Users\\lucia\\Documents\\Programacion\\POO\\MigoniLucianoDASTM\\LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs",
+              "RelativeToolTip": "LucianoGaloMigoni-AppCRUD-Dataset\\frmBaseDatosDataSet.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-10T01:10:30.024Z"
             }
